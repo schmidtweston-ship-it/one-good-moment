@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><title>One Good Moment</title>
+<style>
+html,body{margin:0;height:100%;background:#0f3d2e;color:#fdf6e3;font-family:Georgia,serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+#m{font-size:1.6rem;line-height:1.45;max-width:30rem;min-height:9rem;opacity:0;transition:opacity 1.2s}
+#m.on{opacity:1}
+button{margin-top:2.5rem;background:#f4b860;color:#0f3d2e;border:0;border-radius:999px;padding:1.1rem 2.4rem;font-size:1.2rem;font-family:inherit}
+.h{margin-top:2rem;font-size:2.4rem;color:#ff8fa3}
+</style></head><body>
+<div id="m">When it gets heavy, tap once.</div>
+<div class="h">♥ E W</div>
+<button id="b">One good moment</button>
+<script>
+const M=["Will You Marry Me, Eve? Y or N. You asked, and she says yes every day.",
+"My best friend. Equals. One breath. One heart. Always.",
+"Love and Music. It's written on your wall in chalk.",
+"Every day you two ask each other to marry. Every day the answer is yes.",
+"The walks. Coffee in your hand, Eve beside you, and the fear getting smaller with every step.",
+"Aspen, April 8th. You two walked in and made it official, common law, on paper.",
+"Sissy. When the divorce hit, that cat stayed right there with you, night after night.",
+"The strengths list from therapy in 2019. Somebody wrote down what's good in you, and it's all still true.",
+"Stack the good times. One more today goes on the pile.",
+"Lean into good. That's the direction you've always picked.",
+"Stay curious, keep your balance. That's how you've always learned.",
+"You never give up. Not then, not now.",
+"You're here for family. They're here because you are.",
+"One, two, Eve, four. Boom boom. Mom brought the rhythm back.",
+"Another 24 hours of recovery. The dark has never scared you."];
+let last=-1;const m=document.getElementById('m');
+document.getElementById('b').onclick=()=>{let i;do{i=Math.floor(Math.random()*M.length)}while(i===last);last=i;
+m.classList.remove('on');setTimeout(()=>{m.textContent=M[i];m.classList.add('on')},400)};
+m.classList.add('on');
+</script></body></html>
